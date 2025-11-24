@@ -1,8 +1,6 @@
 # 💫 About Me:
-I am Vinayak Malviya, a B.Tech graduate in Information Technology from UIT, RGPV. I am passionate about Web Development with hands-on experience in HTML, CSS, JavaScript, React, Node.js, Express.js, MongoDB, along with strong foundations in DSA, OOPS, DBMS, and SQL.
-I served as a Web Developer and later Co-Head of the Web Department in the ASPER club, and held leadership roles as Technical Lead and Executive Head at CodeAdept. I also completed a 10-month SDE Internship at WanderMeWell, gaining valuable industry exposure in building full-stack applications.
-In addition to my technical expertise, I bring leadership and event management skills, enabling me to collaborate effectively and deliver impactful results.
-
+I'm a Full Stack Web Developer (MERN) and currently working as an Assistant System Engineer – Trainee at TCS, Pune. I enjoy building scalable web applications and writing clean, maintainable code.
+Previously, I worked as an SDE Intern at WanderMeWell, where I contributed to responsive UI development, feature implementation, API creation and integration.
 
 ## 🌐 Connect With Me  
 
