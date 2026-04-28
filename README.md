@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a Full Stack Web Developer (MERN) and currently working as an Assistant System Engineer – Trainee at TCS, Pune. I enjoy building scalable web applications and writing clean, maintainable code.
+I'm a Full Stack Web Developer (MERN & Java Stack) and currently working as an Assistant System Engineer – Trainee at TCS, Pune. I enjoy building scalable web applications and writing clean, maintainable code.
 Previously, I worked as an SDE Intern at WanderMeWell, where I contributed to responsive UI development, feature implementation, API creation and integration.
 
 ## 🌐 Connect With Me  
@@ -28,6 +28,7 @@ Previously, I worked as an SDE Intern at WanderMeWell, where I contributed to re
 
 ### 🎨 Frontend Development  
 ![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Angular](https://img.shields.io/badge/Angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
 ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
@@ -40,6 +41,7 @@ Previously, I worked as an SDE Intern at WanderMeWell, where I contributed to re
 ### ⚙️ Backend & Database  
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/SpringBoot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black)
 
