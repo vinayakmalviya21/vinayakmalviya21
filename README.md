@@ -15,7 +15,7 @@ Previously, I worked for **10 months as an SDE Intern at WanderMeWell**, contrib
 [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46.svg?logo=GeeksforGeeks&logoColor=white)](https://www.geeksforgeeks.org/user/vinayakmalviya21/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116.svg?logo=leetcode&logoColor=white)](https://leetcode.com/u/vinayakmalviya21/)
 
-📄 [**View My Resume**](https://drive.google.com/file/d/1j5RwonN9L-P2nJGX3BP9F_WNM0txzFj0/view?usp=sharing)
+📄 [**View My Resume**](https://drive.google.com/file/d/1kDUz7yKxGCa5DW2Bov9GYsRUaRoc_8gx/view)
 
 ---
 
